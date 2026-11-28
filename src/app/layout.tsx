@@ -15,6 +15,7 @@ export default function RootLayout({
     <html lang="pt-BR">
       <body
         className={`relative antialiased`}
+        cz-shortcut-listen="true"
       >
         <Header/>
         {children}
